@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brywaycrest.co.ke/sitemap.xml
